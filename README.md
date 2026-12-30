@@ -1,42 +1,33 @@
-Enquête sur les conditions de travail et le bien-être des travailleuses domestiques au Sénégal
+Recensement des entreprises et organisations professionnelles artisanales de la commune de Meckhé (REOPAM)
 
-Rapport provisoire, 2026. Enquête réalisée par l'ANSD à la demande du CRADESC, dans le cadre du Projet d'Appui stratégique aux Travailleuses domestiques (PASTDOM).
+Rapport final, janvier 2024. Réalisé par la Commune de Méckhé avec l'appui technique de l'ANSD.
 
 Résumé
 
-L'enquête décrit les conditions de vie et de travail des travailleuses domestiques et leurs liens avec la santé, la protection sociale et l'accès aux droits. Elle montre des paiements généralement réguliers, mais un secteur très informel : presque aucun contrat écrit et une faible couverture sociale.
+Ce recensement dresse le portrait du secteur artisanal de Meckhé afin d'orienter la politique communale. La cartographie s'est déroulée du 3 au 11 février 2021 et la collecte du 12 avril au 14 mai 2022. La commune compte 1 089 unités de production (UP) et 21 organisations professionnelles artisanales (OPA). La cordonnerie et la couture dominent. Le secteur reste très peu formalisé.
 
 Objectifs
-Décrire le profil et les conditions de travail des travailleuses domestiques
-Évaluer les effets sur la santé et les obstacles à l'accès aux soins
-Mesurer la protection sociale et analyser les mécanismes de protection
-Formuler des recommandations
+Recenser les entreprises artisanales et les organisations professionnelles
+Mettre en place une base de données et d'indicateurs
+Éclairer les politiques de développement de l'artisanat
 Méthodologie
-Zone : Dakar, Diourbel, Kaolack, Louga, Saint-Louis et Thiès
-Sondage stratifié à deux degrés : 65 districts de recensement, 1 300 ménages tirés
-950 ménages enquêtés (73,1 %), dont 542 avec au moins une travailleuse domestique
-708 travailleuses interrogées
-Collecte : du 9 juillet au 8 août 2026, sur supports électroniques
+Zone : sept quartiers de la commune
+Outils : deux questionnaires (entreprises et OPA), collecte sur tablettes avec GPS
+Recensement exhaustif des métiers localisables ; choix raisonné pour les métiers exercés à domicile (broderie à la main, etc.)
 Résultats principaux
 Indicateur	Valeur
-Âgées de 18 à 34 ans	71 %
-Âgées de moins de 18 ans	11 %
-Sans formation au métier	53,9 %
-Contrat écrit / accord oral / aucun accord	0,6 % / 63,8 % / 35,3 %
-Payées régulièrement	92,5 %
-Non affiliées à la Caisse de sécurité sociale	92,9 %
-Ayant subi au moins un accident du travail	10,3 %
-Ne connaissant aucune institution de protection	82,1 %
-Ne souhaitant pas rester dans le métier	79 %
+Unités de production	1 089
+OPA	21
+Cordonnerie / Couture	34,2 % / 24,5 %
+Entreprises individuelles (forme juridique)	76,2 %
+Chiffre d'affaires estimé en 2021	11 029 721 003 FCFA
+Chefs d'atelier femmes / hommes	23 % / 77 %
+Inscription à la chambre de métiers	14 %
+UP disposant d'un NINEA	2,3 %
+UP exportatrices	14 %
 Recommandations
-Généraliser le contrat écrit
-Faciliter l'affiliation à la protection sociale
-Informer les travailleuses sur leurs droits et les recours
-Protéger les mineures
-Développer la formation et la certification
-Améliorer l'accès aux soins et la protection de la maternité
-Encadrer les agences de placement
-Renforcer la production de données
-Limites
-
-Peu de ménages ruraux (80 dans l'échantillon), réponses déclaratives, non-réponse de 26,9 %. Les associations observées ne prouvent pas de lien de cause à effet. Seules les six régions citées sont couvertes.
+Créer des organisations interprofessionnelles par filière
+Élaborer un plan stratégique de développement de l'artisanat
+Installer à Meckhé un service pilote du ministère chargé de l'Artisanat
+Traiter et valoriser les déchets artisanaux
+Capitaliser le partenariat Commune et ANSD et l'étendre à d'autres collectivités
